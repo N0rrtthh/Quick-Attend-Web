@@ -1,0 +1,18 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "scheds",
+      "queryScope": "COLLECTION",
+      "fields": [
+        {
+          "fieldPath": "profid",
+          "order": "ASCENDING"
+        },
+        {
+          "fieldPath": "startdate",
+          "order": "ASCENDING"
+        }
+      ]
+    }
+  ]
+}

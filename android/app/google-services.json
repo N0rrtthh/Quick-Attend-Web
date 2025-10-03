@@ -1,0 +1,134 @@
+{
+  "project_info": {
+    "project_number": "604035721401",
+    "project_id": "auth-f5895",
+    "storage_bucket": "auth-f5895.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604035721401:android:b2b095bb020f601138d368",
+        "android_client_info": {
+          "package_name": "com.mycompany.googleauth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "604035721401-ng8dlni3a0lh3unsqq47v5i1knauejl5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.googleauth",
+            "certificate_hash": "5136c0cb8dbbd16fa2c0f4bca78a52721f63c944"
+          }
+        },
+        {
+          "client_id": "604035721401-deagp3cclo8krdjkcbbu8bc4humbp85t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc6TsS8h4GNW-8BTWFcO5LgTZdQ5BUQNk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "604035721401-deagp3cclo8krdjkcbbu8bc4humbp85t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "604035721401-cd5en51mhf63386ed906lbt2rksvhg90.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.googleauth"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604035721401:android:edc8e4bf0064eeb438d368",
+        "android_client_info": {
+          "package_name": "com.mycompany.quickattend"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "604035721401-deagp3cclo8krdjkcbbu8bc4humbp85t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc6TsS8h4GNW-8BTWFcO5LgTZdQ5BUQNk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "604035721401-deagp3cclo8krdjkcbbu8bc4humbp85t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "604035721401-cd5en51mhf63386ed906lbt2rksvhg90.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.googleauth"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:604035721401:android:69cdd809405bf84238d368",
+        "android_client_info": {
+          "package_name": "com.mycompany.webgoogleauth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "604035721401-f6k5dt2dgfla5401goqvuu7nsuhuvkkg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mycompany.webgoogleauth",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "604035721401-deagp3cclo8krdjkcbbu8bc4humbp85t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc6TsS8h4GNW-8BTWFcO5LgTZdQ5BUQNk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "604035721401-deagp3cclo8krdjkcbbu8bc4humbp85t.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "604035721401-cd5en51mhf63386ed906lbt2rksvhg90.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mycompany.googleauth"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
